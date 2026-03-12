@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">ForuButtons</string>
+    <string name="btn1_str">네이버 홈페이지 열기</string>
+    <string name="btn2_str">친구에게 전화하기</string>
+    <string name="btn3_str">갤러리</string>
+    <string name="btn4_str">앱 종료</string>
+</resources>
